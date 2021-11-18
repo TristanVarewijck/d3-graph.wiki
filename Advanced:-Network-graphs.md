@@ -1,6 +1,6 @@
 In het weekend heb ik heel veel progressie gemaakt ik wil daarom vandaag laten zien wat ik gedaan heb en wat ik nog meer wil doen. 
 
-**mouseover** 
+### mouseover 
 ```jsx
 .on('mouseover', function (d, i) { // tooltip on mousover with additional data attacheted in the update function
             tooltip
@@ -24,6 +24,7 @@ In het weekend heb ik heel veel progressie gemaakt ik wil daarom vandaag laten z
 Wat me een coole functie leek was een mousover die samenvattingende data liet zien wanneer je over de bars hoverd. 
 Ik heb dit gedaan door de .on method aan de rects toe te voegen, wanneer je muis er overheen hovert laat hij de data zien als je muis weer verdwijnt gaan de data weg. :) 
 
+### Labels
 Ook heb ik de x en y labels gemaakt die aangeven waarde grafiek over gaat. 
 
 ```jsx
