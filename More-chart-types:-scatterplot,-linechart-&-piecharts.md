@@ -1,4 +1,4 @@
-Op dag ben ik gewoon verder gegaan met de cursus ik heb vandaag geoefend met de verschillende manieren van het maken van de xAxis en de yAxis. 
+Vandaag ben ik gewoon verder gegaan met de cursus ik heb vandaag geoefend met de verschillende manieren van het maken van de xAxis en de yAxis. 
 
 Voor het maken van de xAxis van mijn barchart heb ik d3.scaleBand() gebruikt. Waarom? omdat scaleBand een speciale method is voor het maken van de xAxis voor een barchart. 
 
