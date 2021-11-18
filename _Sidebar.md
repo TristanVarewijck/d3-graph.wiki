@@ -1,7 +1,7 @@
 ## WEEK 1 📆:
 - [Introduction to SVG](https://github.com/TristanVarewijck/d3-graph/wiki/Introduction-SVG)
 - [Introduction livecoding d3](https://github.com/TristanVarewijck/d3-graph/wiki/Introduction---Livecoding-w--D3)
-- [Functional Programming + Wiki/Readme](https://github.com/TristanVarewijck/functional-programming/wiki/Functional-Programming---Wiki-Readme)
+- [D3 Scales](https://github.com/TristanVarewijck/d3-graph/wiki/D3-Scales---Build-tools-101)
 - [Cleaning & Chaining livecoding](https://github.com/TristanVarewijck/functional-programming/wiki/Cleaning-&-Chaining-livecoding)
 - [Terminal deep dive / Feedback](https://github.com/TristanVarewijck/functional-programming/wiki/Terminal-deep-dive---Feedback)
 
