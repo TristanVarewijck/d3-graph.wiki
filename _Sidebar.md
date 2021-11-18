@@ -1,6 +1,6 @@
 ## WEEK 1 📆:
 - [Introduction to SVG](https://github.com/TristanVarewijck/d3-graph/wiki/Introduction-SVG)
-- [Recap: Block Tech & JavaScript Refresh](https://github.com/TristanVarewijck/functional-programming/wiki/Recap:-Block-Tech-&-JavaScript-Refresh)
+- [Introduction livecoding d3](https://github.com/TristanVarewijck/d3-graph/wiki/Introduction---Livecoding-w--D3)
 - [Functional Programming + Wiki/Readme](https://github.com/TristanVarewijck/functional-programming/wiki/Functional-Programming---Wiki-Readme)
 - [Cleaning & Chaining livecoding](https://github.com/TristanVarewijck/functional-programming/wiki/Cleaning-&-Chaining-livecoding)
 - [Terminal deep dive / Feedback](https://github.com/TristanVarewijck/functional-programming/wiki/Terminal-deep-dive---Feedback)
