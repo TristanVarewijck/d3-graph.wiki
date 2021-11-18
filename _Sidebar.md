@@ -3,7 +3,7 @@
 - [Introduction livecoding d3](https://github.com/TristanVarewijck/d3-graph/wiki/Introduction---Livecoding-w--D3)
 - [D3 Scales](https://github.com/TristanVarewijck/d3-graph/wiki/D3-Scales---Build-tools-101)
 - [Transitions](https://github.com/TristanVarewijck/d3-graph/wiki/D3-Transitions)
-- [Terminal deep dive / Feedback](https://github.com/TristanVarewijck/functional-programming/wiki/Terminal-deep-dive---Feedback)
+- [More chart types](https://github.com/TristanVarewijck/d3-graph/wiki/More-chart-types:-scatterplot,-linechart-&-piecharts)
 
 ## WEEK 2 📆:
 - [Recap Week 1 + Documentation](https://github.com/TristanVarewijck/functional-programming/wiki/Recap-Week-1---Documentation)
