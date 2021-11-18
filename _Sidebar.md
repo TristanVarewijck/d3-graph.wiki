@@ -1,5 +1,5 @@
 ## WEEK 1 📆:
-- [Introduction, setting up Github](https://github.com/TristanVarewijck/functional-programming/wiki/Introduction,-setting-up-Github)
+- [Introduction to SVG](https://github.com/TristanVarewijck/d3-graph/wiki/Introduction-SVG)
 - [Recap: Block Tech & JavaScript Refresh](https://github.com/TristanVarewijck/functional-programming/wiki/Recap:-Block-Tech-&-JavaScript-Refresh)
 - [Functional Programming + Wiki/Readme](https://github.com/TristanVarewijck/functional-programming/wiki/Functional-Programming---Wiki-Readme)
 - [Cleaning & Chaining livecoding](https://github.com/TristanVarewijck/functional-programming/wiki/Cleaning-&-Chaining-livecoding)
