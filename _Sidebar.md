@@ -8,6 +8,6 @@
 ## WEEK 2 📆:
 - [Network-graphs](https://github.com/TristanVarewijck/d3-graph/wiki/Advanced:-Network-graphs)
 - [No lecture - peer feedback](https://github.com/TristanVarewijck/d3-graph/wiki/No-lectures---peer-feedback)
-- [Feedback sessions #1](https://github.com/TristanVarewijck/functional-programming/wiki/Feedback-sessions-%231)
+- [Feedback sessions #1](https://github.com/TristanVarewijck/d3-graph/wiki/Feedback-sessions-1)
 - [Feedback sessions #2](https://github.com/TristanVarewijck/functional-programming/wiki/Feedback-sessions-%232)
 - [Assessment](https://github.com/TristanVarewijck/functional-programming/wiki/Assessment)
